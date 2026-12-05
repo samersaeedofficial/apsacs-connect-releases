@@ -1,23 +1,16 @@
 [
   {
-    "version": "v1.13.0",
-    "tag": "librarian-v1.13.0",
+    "version": "v1.11.2",
+    "tag": "librarian-v1.11.2",
     "asset_name": "Librarian-Setup.exe",
-    "download_url": "https://github.com/samersaeedofficial/apsacs-connect-releases/releases/download/librarian-v1.13.0/LibrarianApp-Setup-1.13.0.exe",
+    "download_url": "https://github.com/samersaeedofficial/apsacs-connect-releases/releases/download/librarian-v1.11.2/LibrarianApp-Setup-1.11.2.exe",
     "published_at": "2026-12-05"
   },
   {
-    "version": "v1.12.0",
-    "tag": "librarian-v1.12.0",
+    "version": "v1.11.1",
+    "tag": "librarian-v1.11.1",
     "asset_name": "Librarian-Setup.exe",
-    "download_url": "https://github.com/samersaeedofficial/apsacs-connect-releases/releases/download/librarian-v1.12.0/LibrarianApp-Setup-1.12.0.exe",
-    "published_at": "2026-12-05"
-  },
-  {
-    "version": "v1.10.0",
-    "tag": "librarian-v1.10.0",
-    "asset_name": "Librarian-Setup.exe",
-    "download_url": "https://github.com/samersaeedofficial/apsacs-connect-releases/releases/download/librarian-v1.10.0/LibrarianApp-Setup-1.10.0.exe",
+    "download_url": "https://github.com/samersaeedofficial/apsacs-connect-releases/releases/download/librarian-v1.11.1/LibrarianApp-Setup-1.11.1.exe",
     "published_at": "2026-12-05"
   },
   {
@@ -25,6 +18,13 @@
     "tag": "librarian-v1.11.0",
     "asset_name": "Librarian-Setup.exe",
     "download_url": "https://github.com/samersaeedofficial/apsacs-connect-releases/releases/download/librarian-v1.11.0/LibrarianApp-Setup-1.11.0.exe",
+    "published_at": "2026-12-05"
+  },
+  {
+    "version": "v1.10.0",
+    "tag": "librarian-v1.10.0",
+    "asset_name": "Librarian-Setup.exe",
+    "download_url": "https://github.com/samersaeedofficial/apsacs-connect-releases/releases/download/librarian-v1.10.0/LibrarianApp-Setup-1.10.0.exe",
     "published_at": "2026-12-05"
   }
 ]
