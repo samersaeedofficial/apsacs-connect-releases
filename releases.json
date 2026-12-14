@@ -1,5 +1,12 @@
 [
   {
+    "version": "v1.17.1",
+    "tag": "librarian-v1.17.1",
+    "asset_name": "LibrarianApp-Setup-1.17.1.exe",
+    "download_url": "https://github.com/samersaeedofficial/apsacs-connect-releases/releases/download/librarian-v1.17.1/LibrarianApp-Setup-1.17.1.exe",
+    "published_at": "2026-12-14"
+  },
+  {
     "version": "v1.17.0",
     "tag": "librarian-v1.17.0",
     "asset_name": "LibrarianApp-Setup-1.17.0.exe",
