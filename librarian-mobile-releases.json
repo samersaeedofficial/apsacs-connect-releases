@@ -2,6 +2,16 @@
   {
     "app_id": "librarian_mobile",
     "platform": "android",
+    "version": "v1.3.1",
+    "build_number": 59,
+    "tag": "librarian-mobile-v1.3.1",
+    "asset_name": "APSACS-Connect-Librarian-Mobile-v1.3.1.apk",
+    "download_url": "https://github.com/samersaeedofficial/apsacs-connect-releases/releases/download/librarian-mobile-v1.3.1/APSACS-Connect-Librarian-Mobile-v1.3.1.apk",
+    "published_at": "2026-12-29"
+  },
+  {
+    "app_id": "librarian_mobile",
+    "platform": "android",
     "version": "v1.3.0",
     "build_number": 52,
     "tag": "librarian-mobile-v1.3.0",
